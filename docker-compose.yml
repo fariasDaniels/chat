@@ -1,0 +1,15 @@
+version: '3.8'
+
+services:
+  api:
+    build: .
+    container_name: chat_api
+    ports:
+      - "8000:8000"
+    volumes:
+      - .:/app
+      - ./uploads:/app/uploads
+      - ./chat.db:/app/chat.db
+    environment:
+      - DATABASE_URL=sqlite:///./chat.db
+    restart: always

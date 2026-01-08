@@ -1,0 +1,11 @@
+venv/
+chat.db
+.env
+uploads/
+
+# Python bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
